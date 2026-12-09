@@ -80,7 +80,16 @@ img{max-width:100%;display:block}
 @keyframes zin{from{transform:scale(1)}to{transform:scale(1.12)}}
 @keyframes zout{from{transform:scale(1.12)}to{transform:scale(1)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,15,.55) 0,rgba(14,14,15,0) 22%,rgba(14,14,15,0) 45%,rgba(14,14,15,.88) 100%);pointer-events:none}
-.ht{position:absolute;z-index:2;left:var(--g);right:var(--g);bottom:clamp(28px,6vh,64px);display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+#slides{position:absolute;inset:0;z-index:0}
+.hero::after{z-index:1}
+.hz{position:absolute;top:64px;bottom:0;width:32%;z-index:3;display:flex;align-items:center;border:0;padding:0 clamp(12px,2.5vw,32px);background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hz.l{left:0;justify-content:flex-start;cursor:w-resize}
+.hz.r{right:0;justify-content:flex-end;cursor:e-resize}
+.hz span{width:52px;height:52px;border-radius:50%;border:1px solid rgba(237,234,228,.35);background:rgba(14,14,15,.55);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;font-size:22px;opacity:.85;transition:opacity .25s,background .25s,border-color .25s}
+.hz:hover span,.hz:focus-visible span{opacity:1;background:rgba(14,14,15,.8);border-color:var(--ink)}
+.hz:focus-visible{outline:none}
+.bars i{cursor:pointer}
+.ht{position:absolute;z-index:4;pointer-events:none;left:var(--g);right:var(--g);bottom:clamp(28px,6vh,64px);display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .ht h1{margin:0;font:600 clamp(60px,10vw,138px)/.9 "Barlow Condensed",sans-serif;letter-spacing:-.01em}
 .ht p{margin:14px 0 22px;font-size:clamp(17px,1.6vw,20px);color:#D6D2CB;max-width:34em}
 .ht .row{display:flex;gap:12px;flex-wrap:wrap}
@@ -89,7 +98,9 @@ img{max-width:100%;display:block}
 .cap a:hover{color:var(--ink)}
 .cap b{display:block;font:500 22px/1.15 "Barlow Condensed",sans-serif;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cap a{display:block}
-.bars{display:flex;gap:6px}
+.bars{display:flex;gap:6px;padding:8px 0}
+.ht a,.ht .cap,.ht .row{pointer-events:auto}
+@media(max-width:720px){.hz{width:22%;top:40%;bottom:auto;height:30%}.hz span{width:42px;height:42px;font-size:18px}}
 .bars i{width:22px;height:2px;background:rgba(237,234,228,.25);overflow:hidden;display:block}
 .bars i.on::before{content:"";display:block;height:100%;background:var(--ink);animation:fill 6s linear forwards}
 @keyframes fill{from{width:0}to{width:100%}}
@@ -97,6 +108,8 @@ img{max-width:100%;display:block}
 </style>
 <section class="hero" id="inicio" aria-label="Fotos em destaque">
   <div id="slides"></div>
+  <button class="hz l" id="hp" aria-label="Foto anterior"><span aria-hidden="true">←</span></button>
+  <button class="hz r" id="hnx" aria-label="Próxima foto"><span aria-hidden="true">→</span></button>
   <div class="ht">
     <div>
       <h1 id="hn">Caique Bonfim</h1>
@@ -324,7 +337,16 @@ let hi=0;
 const setCap=()=>{const a=albumOf(HERO[hi]);$("capl").style.visibility=a?"visible":"hidden";if(a){$("capt").textContent=a.titulo;$("capl").href="#"+a.id}};
 const goHero=k=>{const p=sls[hi];p.classList.remove("on");p.classList.add("out");setTimeout(()=>p.classList.remove("out"),2400);brs[hi].classList.remove("on");hi=(k+HERO.length)%HERO.length;const n=sls[hi];n.classList.remove("out");void n.offsetWidth;n.classList.add("on");void brs[hi].offsetWidth;brs[hi].classList.add("on");setCap()};
 setCap();
-if(!RM&&HERO.length>1)setInterval(()=>{if(!document.hidden&&$("home").style.display!=="none")goHero(hi+1)},6000);
+let htm=null;
+const sched=()=>{clearTimeout(htm);if(!RM&&HERO.length>1)htm=setTimeout(()=>{if(!document.hidden&&$("home").style.display!=="none")goHero(hi+1);sched()},6000)};
+const nav=k=>{if(HERO.length>1&&k!==hi){goHero(k);sched()}};
+$("hp").onclick=()=>nav(hi-1);$("hnx").onclick=()=>nav(hi+1);
+if(HERO.length<2){$("hp").hidden=true;$("hnx").hidden=true}
+$("bars").addEventListener("click",e=>{const i=[...$("bars").children].indexOf(e.target);if(i>=0)nav(i)});
+let hx=null;
+$("inicio").addEventListener("touchstart",e=>{hx=e.touches[0].clientX},{passive:true});
+$("inicio").addEventListener("touchend",e=>{if(hx===null)return;const dx=e.changedTouches[0].clientX-hx;hx=null;if(Math.abs(dx)>50)nav(hi+(dx<0?1:-1))},{passive:true});
+sched();
 
 const used=ORDER.filter(c=>ALB.some(a=>a.categoria===c)).concat([...new Set(ALB.map(a=>a.categoria).filter(c=>c&&!ORDER.includes(c)))]);
 $("chips").innerHTML=`<button class="on" data-c="">Todos</button>`+used.map(c=>`<button data-c="${esc(c)}">${esc(catName(c))}</button>`).join("");
