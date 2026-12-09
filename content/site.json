@@ -1,0 +1,61 @@
+{
+  "nome": "Caique Bonfim",
+  "subtitulo": "Fotógrafo",
+  "botao_orcamento": "Pedir orçamento",
+  "botao_ver_trabalhos": "Ver trabalhos",
+  "destaques": [
+    "img/alem-da-visao/01.jpg",
+    "img/obesityweek/02.jpg",
+    "img/1-ano-vicente/09.jpg",
+    "img/b2b-summit/04.jpg",
+    "img/reportagem/08.jpg",
+    "img/alem-da-visao/02.jpg",
+    "img/obesityweek/03.jpg",
+    "img/1-ano-vicente/02.jpg",
+    "img/reportagem/01.jpg"
+  ],
+  "clientes_titulo": "Trabalhos para",
+  "clientes": [
+    "Guedert Films",
+    "Massa Pop TV",
+    "Kids Cake",
+    "Equipe Adon",
+    "Equipe Sub Zero",
+    "Dra. Gabriela Vale"
+  ],
+  "trabalhos_titulo": "Trabalhos",
+  "categorias": {
+    "corporativo": "Corporativo",
+    "eventos": "Eventos",
+    "esporte": "Esporte e motor",
+    "marcas": "Marcas",
+    "ensaios": "Ensaios",
+    "social": "Social"
+  },
+  "sobre_titulo": "Sobre",
+  "sobre_foto": "img/obesityweek/05.jpg",
+  "sobre_texto": "Sou o Caique, fotógrafo. Fotografo eventos corporativos e institucionais, congressos, shows, esporte e motor, conteúdo para marcas, ensaios e festas. Atendo São Paulo e outras regiões, conforme o projeto.\n\nNo evento, trabalho para estar no lugar certo sem atrapalhar: o palestrante no ponto alto da fala, o networking acontecendo, o detalhe da marca, a reação de quem está ali.",
+  "passos": [
+    {
+      "titulo": "Você me conta",
+      "texto": "O tipo de evento, a data, o local e onde as fotos vão ser usadas."
+    },
+    {
+      "titulo": "Eu mando a proposta",
+      "texto": "Com o que está incluído e o prazo de entrega."
+    },
+    {
+      "titulo": "As fotos chegam editadas",
+      "texto": "Com cores fiéis, prontas para redes, imprensa e site."
+    }
+  ],
+  "contato_titulo": "Vamos fotografar o seu próximo evento",
+  "contato_botao": "Pedir orçamento no WhatsApp",
+  "whatsapp": "5511953545599",
+  "whatsapp_texto": "(11) 95354-5599",
+  "mensagem_whatsapp": "Olá, Caique! Vi seu portfólio e quero um orçamento para ",
+  "email": "caiquesilvabonfim@gmail.com",
+  "instagram": "caiquesbonfim",
+  "rodape_esquerda": "© 2026 Caique Bonfim · Fotógrafo",
+  "rodape_direita": "Corporativo, eventos, esporte, marcas, ensaios e festas"
+}

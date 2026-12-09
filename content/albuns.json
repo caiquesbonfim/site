@@ -1,0 +1,340 @@
+[
+  {
+    "titulo": "ObesityWeek Brasil",
+    "id": "obesityweek",
+    "categoria": "corporativo",
+    "cliente": "Para Guedert Films",
+    "descricao": "Congresso médico em três dias: palestras, estandes e networking.",
+    "capa": "img/obesityweek/03.jpg",
+    "fotos": [
+      "img/obesityweek/01.jpg",
+      "img/obesityweek/02.jpg",
+      "img/obesityweek/03.jpg",
+      "img/obesityweek/04.jpg",
+      "img/obesityweek/05.jpg",
+      "img/obesityweek/06.jpg",
+      "img/obesityweek/07.jpg",
+      "img/obesityweek/08.jpg",
+      "img/obesityweek/09.jpg",
+      "img/obesityweek/10.jpg",
+      "img/obesityweek/11.jpg",
+      "img/obesityweek/12.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "B2B Summit",
+    "id": "b2b-summit",
+    "categoria": "corporativo",
+    "cliente": "Para Guedert Films",
+    "descricao": "Palco, entrevistas, estandes e ativações de marca.",
+    "capa": "img/b2b-summit/02.jpg",
+    "fotos": [
+      "img/b2b-summit/01.jpg",
+      "img/b2b-summit/02.jpg",
+      "img/b2b-summit/03.jpg",
+      "img/b2b-summit/04.jpg",
+      "img/b2b-summit/05.jpg",
+      "img/b2b-summit/06.jpg",
+      "img/b2b-summit/07.jpg",
+      "img/b2b-summit/08.jpg",
+      "img/b2b-summit/09.jpg",
+      "img/b2b-summit/10.jpg",
+      "img/b2b-summit/11.jpg",
+      "img/b2b-summit/12.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Além da Visão · Reportagem",
+    "id": "reportagem",
+    "categoria": "eventos",
+    "cliente": "Para Massa Pop TV",
+    "descricao": "Os bastidores da reportagem no autódromo, com o desafio do piloto vendado.",
+    "capa": "img/reportagem/08.jpg",
+    "fotos": [
+      "img/reportagem/01.jpg",
+      "img/reportagem/02.jpg",
+      "img/reportagem/03.jpg",
+      "img/reportagem/04.jpg",
+      "img/reportagem/05.jpg",
+      "img/reportagem/06.jpg",
+      "img/reportagem/07.jpg",
+      "img/reportagem/08.jpg",
+      "img/reportagem/09.jpg",
+      "img/reportagem/10.jpg",
+      "img/reportagem/11.jpg",
+      "img/reportagem/12.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Além da Visão · Track Day",
+    "id": "alem-da-visao",
+    "categoria": "esporte",
+    "cliente": "Track day",
+    "descricao": "Monopostos, superesportivos e a rotina dos boxes num dia de pista.",
+    "capa": "img/alem-da-visao/04.jpg",
+    "fotos": [
+      "img/alem-da-visao/01.jpg",
+      "img/alem-da-visao/02.jpg",
+      "img/alem-da-visao/03.jpg",
+      "img/alem-da-visao/04.jpg",
+      "img/alem-da-visao/05.jpg",
+      "img/alem-da-visao/06.jpg",
+      "img/alem-da-visao/07.jpg",
+      "img/alem-da-visao/08.jpg",
+      "img/alem-da-visao/09.jpg",
+      "img/alem-da-visao/10.jpg",
+      "img/alem-da-visao/11.jpg",
+      "img/alem-da-visao/12.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "1 ano do Vicente",
+    "id": "1-ano-vicente",
+    "categoria": "social",
+    "cliente": "Festa em família",
+    "descricao": "O aniversário de um ano, entre balões e bolo.",
+    "capa": "img/1-ano-vicente/01.jpg",
+    "fotos": [
+      "img/1-ano-vicente/01.jpg",
+      "img/1-ano-vicente/02.jpg",
+      "img/1-ano-vicente/03.jpg",
+      "img/1-ano-vicente/04.jpg",
+      "img/1-ano-vicente/05.jpg",
+      "img/1-ano-vicente/06.jpg",
+      "img/1-ano-vicente/07.jpg",
+      "img/1-ano-vicente/08.jpg",
+      "img/1-ano-vicente/09.jpg",
+      "img/1-ano-vicente/10.jpg",
+      "img/1-ano-vicente/11.jpg",
+      "img/1-ano-vicente/12.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Final da Kings League",
+    "id": "kings-league",
+    "categoria": "eventos",
+    "cliente": "Evento",
+    "descricao": "A bateria e a torcida no dia da final.",
+    "capa": "img/kings-league/01.jpg",
+    "fotos": [
+      "img/kings-league/01.jpg",
+      "img/kings-league/02.jpg",
+      "img/kings-league/03.jpg",
+      "img/kings-league/04.jpg",
+      "img/kings-league/05.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Graduação de Muay Thai · Equipe Adon",
+    "id": "graduacao-adon",
+    "categoria": "esporte",
+    "cliente": "Para Equipe Adon",
+    "descricao": "Exame de graduação num ginásio lotado, do aquecimento à foto oficial.",
+    "capa": "img/graduacao-adon/06.jpg",
+    "fotos": [
+      "img/graduacao-adon/01.jpg",
+      "img/graduacao-adon/02.jpg",
+      "img/graduacao-adon/03.jpg",
+      "img/graduacao-adon/04.jpg",
+      "img/graduacao-adon/05.jpg",
+      "img/graduacao-adon/06.jpg",
+      "img/graduacao-adon/07.jpg",
+      "img/graduacao-adon/08.jpg",
+      "img/graduacao-adon/09.jpg",
+      "img/graduacao-adon/10.jpg",
+      "img/graduacao-adon/11.jpg",
+      "img/graduacao-adon/12.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Inauguração Kids Cake",
+    "id": "inauguracao-kids-cake",
+    "categoria": "eventos",
+    "cliente": "Para Kids Cake",
+    "descricao": "A abertura do espaço físico: produtos, convidados e detalhes.",
+    "capa": "img/inauguracao-kids-cake/01.jpg",
+    "fotos": [
+      "img/inauguracao-kids-cake/01.jpg",
+      "img/inauguracao-kids-cake/02.jpg",
+      "img/inauguracao-kids-cake/03.jpg",
+      "img/inauguracao-kids-cake/04.jpg",
+      "img/inauguracao-kids-cake/05.jpg",
+      "img/inauguracao-kids-cake/06.jpg",
+      "img/inauguracao-kids-cake/07.jpg",
+      "img/inauguracao-kids-cake/08.jpg",
+      "img/inauguracao-kids-cake/09.jpg",
+      "img/inauguracao-kids-cake/10.jpg",
+      "img/inauguracao-kids-cake/11.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Kids Cake · conteúdo para redes",
+    "id": "kids-cake-conteudo",
+    "categoria": "marcas",
+    "cliente": "Para Kids Cake",
+    "descricao": "Bolos, cozinha e bastidores para as redes sociais.",
+    "capa": "img/kids-cake-conteudo/01.jpg",
+    "fotos": [
+      "img/kids-cake-conteudo/01.jpg",
+      "img/kids-cake-conteudo/02.jpg",
+      "img/kids-cake-conteudo/03.jpg",
+      "img/kids-cake-conteudo/04.jpg",
+      "img/kids-cake-conteudo/05.jpg",
+      "img/kids-cake-conteudo/06.jpg",
+      "img/kids-cake-conteudo/07.jpg",
+      "img/kids-cake-conteudo/08.jpg",
+      "img/kids-cake-conteudo/09.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Dra. Gabriela Vale · posicionamento",
+    "id": "dra-gabriela",
+    "categoria": "marcas",
+    "cliente": "Para Dra. Gabriela Vale",
+    "descricao": "Retratos em atendimento para o posicionamento digital.",
+    "capa": "img/dra-gabriela/01.jpg",
+    "fotos": [
+      "img/dra-gabriela/01.jpg",
+      "img/dra-gabriela/02.jpg",
+      "img/dra-gabriela/03.jpg",
+      "img/dra-gabriela/04.jpg",
+      "img/dra-gabriela/05.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Pedido de casamento · João e Lavinia",
+    "id": "pedido-casamento",
+    "categoria": "ensaios",
+    "cliente": "Ensaio",
+    "descricao": "Do passeio no parque ao sim, com o anel em detalhe.",
+    "capa": "img/pedido-casamento/09.jpg",
+    "fotos": [
+      "img/pedido-casamento/01.jpg",
+      "img/pedido-casamento/02.jpg",
+      "img/pedido-casamento/03.jpg",
+      "img/pedido-casamento/04.jpg",
+      "img/pedido-casamento/05.jpg",
+      "img/pedido-casamento/06.jpg",
+      "img/pedido-casamento/07.jpg",
+      "img/pedido-casamento/08.jpg",
+      "img/pedido-casamento/09.jpg",
+      "img/pedido-casamento/10.jpg",
+      "img/pedido-casamento/11.jpg",
+      "img/pedido-casamento/12.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Irmãos em Paraty",
+    "id": "irmaos-paraty",
+    "categoria": "ensaios",
+    "cliente": "Ensaio",
+    "descricao": "Retratos ao ar livre, entre as pedras e o mar.",
+    "capa": "img/irmaos-paraty/01.jpg",
+    "fotos": [
+      "img/irmaos-paraty/01.jpg",
+      "img/irmaos-paraty/02.jpg",
+      "img/irmaos-paraty/03.jpg",
+      "img/irmaos-paraty/04.jpg",
+      "img/irmaos-paraty/05.jpg",
+      "img/irmaos-paraty/06.jpg",
+      "img/irmaos-paraty/07.jpg",
+      "img/irmaos-paraty/08.jpg",
+      "img/irmaos-paraty/09.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Ensaio de Natal · Vicente",
+    "id": "ensaio-natal-vicente",
+    "categoria": "ensaios",
+    "cliente": "Ensaio de família",
+    "descricao": "O primeiro Natal do Vicente, em casa, com os pais.",
+    "capa": "img/ensaio-natal-vicente/01.jpg",
+    "fotos": [
+      "img/ensaio-natal-vicente/01.jpg",
+      "img/ensaio-natal-vicente/02.jpg",
+      "img/ensaio-natal-vicente/03.jpg",
+      "img/ensaio-natal-vicente/04.jpg",
+      "img/ensaio-natal-vicente/05.jpg",
+      "img/ensaio-natal-vicente/06.jpg",
+      "img/ensaio-natal-vicente/07.jpg",
+      "img/ensaio-natal-vicente/08.jpg",
+      "img/ensaio-natal-vicente/09.jpg",
+      "img/ensaio-natal-vicente/10.jpg",
+      "img/ensaio-natal-vicente/11.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Festa de 15 anos",
+    "id": "festa-15-anos",
+    "categoria": "social",
+    "cliente": "Festa",
+    "descricao": "Cerimônia, família e pista de dança.",
+    "capa": "img/festa-15-anos/12.jpg",
+    "fotos": [
+      "img/festa-15-anos/01.jpg",
+      "img/festa-15-anos/02.jpg",
+      "img/festa-15-anos/03.jpg",
+      "img/festa-15-anos/04.jpg",
+      "img/festa-15-anos/05.jpg",
+      "img/festa-15-anos/06.jpg",
+      "img/festa-15-anos/07.jpg",
+      "img/festa-15-anos/08.jpg",
+      "img/festa-15-anos/09.jpg",
+      "img/festa-15-anos/10.jpg",
+      "img/festa-15-anos/11.jpg",
+      "img/festa-15-anos/12.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Graduação de Muay Thai · Equipe Sub Zero",
+    "id": "graduacao-sub-zero",
+    "categoria": "esporte",
+    "cliente": "Para Equipe Sub Zero",
+    "descricao": "Treino e graduação na academia, com detalhe das luvas.",
+    "capa": "img/graduacao-sub-zero/01.jpg",
+    "fotos": [
+      "img/graduacao-sub-zero/01.jpg",
+      "img/graduacao-sub-zero/02.jpg",
+      "img/graduacao-sub-zero/03.jpg",
+      "img/graduacao-sub-zero/04.jpg",
+      "img/graduacao-sub-zero/05.jpg",
+      "img/graduacao-sub-zero/06.jpg",
+      "img/graduacao-sub-zero/07.jpg",
+      "img/graduacao-sub-zero/08.jpg",
+      "img/graduacao-sub-zero/09.jpg"
+    ],
+    "oculto": false
+  },
+  {
+    "titulo": "Carro clássico",
+    "id": "carro-classico",
+    "categoria": "esporte",
+    "cliente": "Autoral",
+    "descricao": "Um coupé amarelo em detalhes, com tom de filme.",
+    "capa": "img/carro-classico/01.jpg",
+    "fotos": [
+      "img/carro-classico/01.jpg",
+      "img/carro-classico/02.jpg",
+      "img/carro-classico/03.jpg",
+      "img/carro-classico/04.jpg",
+      "img/carro-classico/05.jpg",
+      "img/carro-classico/06.jpg",
+      "img/carro-classico/07.jpg"
+    ],
+    "oculto": false
+  }
+]

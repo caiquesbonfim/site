@@ -58,13 +58,13 @@ img{max-width:100%;display:block}
 @media(max-width:720px){.nav{display:none}}
 </style>
 <header class="hd" id="hd">
-  <a class="logo" href="#inicio">Caique Bonfim</a>
+  <a class="logo" href="#inicio" id="lg">Caique Bonfim</a>
   <nav class="nav" aria-label="Seções">
     <a href="#trabalhos">Trabalhos</a>
     <a href="#sobre">Sobre</a>
     <a href="#contato">Contato</a>
   </nav>
-  <a class="btn acc wa" href="#" target="_blank" rel="noopener">Pedir orçamento</a>
+  <a class="btn acc wa bo" href="#" target="_blank" rel="noopener">Pedir orçamento</a>
 </header>
 
 <main id="home">
@@ -96,11 +96,11 @@ img{max-width:100%;display:block}
   <div id="slides"></div>
   <div class="ht">
     <div>
-      <h1>Caique Bonfim</h1>
-      <p>Fotógrafo</p>
+      <h1 id="hn">Caique Bonfim</h1>
+      <p id="hs">Fotógrafo</p>
       <div class="row">
-        <a class="btn acc wa" href="#" target="_blank" rel="noopener">Pedir orçamento</a>
-        <a class="btn gh" href="#trabalhos">Ver trabalhos</a>
+        <a class="btn acc wa bo" href="#" target="_blank" rel="noopener">Pedir orçamento</a>
+        <a class="btn gh" href="#trabalhos" id="bvt">Ver trabalhos</a>
       </div>
     </div>
     <div class="cap">
@@ -118,10 +118,10 @@ img{max-width:100%;display:block}
 .cli span{color:var(--mut);font-size:14px}
 .cli b{font:500 clamp(20px,2vw,26px)/1.2 "Barlow Condensed",sans-serif;color:#BDB9B2;white-space:nowrap}
 </style>
-<section class="band cli" aria-label="Clientes">
+<section class="band cli" id="cli" aria-label="Clientes">
   <div class="wrap">
-    <span>Trabalhos para</span>
-    <b>Guedert Films</b><b>Massa Pop TV</b><b>Kids Cake</b><b>Equipe Adon</b><b>Equipe Sub Zero</b><b>Dra. Gabriela Vale</b>
+    <span id="clt">Trabalhos para</span>
+    <span id="cll" style="display:contents"></span>
   </div>
 </section>
 
@@ -146,7 +146,7 @@ h2{margin:0;font:600 clamp(38px,5vw,60px)/1 "Barlow Condensed",sans-serif;letter
 <section class="band" id="trabalhos">
   <div class="wrap">
     <div class="th">
-      <h2>Trabalhos</h2>
+      <h2 id="trt">Trabalhos</h2>
       <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
     </div>
     <div class="grid" id="cards"></div>
@@ -157,7 +157,7 @@ h2{margin:0;font:600 clamp(38px,5vw,60px)/1 "Barlow Condensed",sans-serif;letter
 .ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:center;border-top:1px solid var(--line)}
 .ab figure{margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:3px;background:var(--card)}
 .ab figure img{width:100%;height:100%;object-fit:cover}
-.ab p{font-size:18px;color:#D6D2CB;max-width:36em;margin:18px 0}
+#sbx p{font-size:18px;color:#D6D2CB;max-width:36em;margin:18px 0}
 .steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:0;border-top:1px solid var(--line)}
 .steps li{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:16px}
 .steps b{font:500 20px/1.2 "Barlow Condensed",sans-serif}
@@ -166,16 +166,11 @@ h2{margin:0;font:600 clamp(38px,5vw,60px)/1 "Barlow Condensed",sans-serif;letter
 </style>
 <section class="band" id="sobre">
   <div class="wrap ab">
-    <figure><img id="abimg" alt="Convidada filma uma palestra com o celular no ObesityWeek Brasil" loading="lazy"></figure>
+    <figure><img id="abimg" alt="" loading="lazy"></figure>
     <div>
-      <h2>Sobre</h2>
-      <p>Sou o Caique, fotógrafo. Fotografo eventos corporativos e institucionais, congressos, shows, esporte e motor, conteúdo para marcas, ensaios e festas. Atendo São Paulo e outras regiões, conforme o projeto.</p>
-      <p>No evento, trabalho para estar no lugar certo sem atrapalhar: o palestrante no ponto alto da fala, o networking acontecendo, o detalhe da marca, a reação de quem está ali.</p>
-      <ul class="steps">
-        <li><b>Você me conta</b><span>O tipo de evento, a data, o local e onde as fotos vão ser usadas.</span></li>
-        <li><b>Eu mando a proposta</b><span>Com o que está incluído e o prazo de entrega.</span></li>
-        <li><b>As fotos chegam editadas</b><span>Com cores fiéis, prontas para redes, imprensa e site.</span></li>
-      </ul>
+      <h2 id="sbt">Sobre</h2>
+      <div id="sbx"></div>
+      <ul class="steps" id="stp"></ul>
     </div>
   </div>
 </section>
@@ -211,7 +206,7 @@ h2{margin:0;font:600 clamp(38px,5vw,60px)/1 "Barlow Condensed",sans-serif;letter
   <div class="ms" id="ms"></div>
   <div class="nx">
     <a class="n" id="nx" href="#">Próximo trabalho<b></b></a>
-    <a class="btn acc wa" href="#" target="_blank" rel="noopener">Pedir orçamento</a>
+    <a class="btn acc wa bo" href="#" target="_blank" rel="noopener">Pedir orçamento</a>
   </div>
 </main>
 
@@ -234,19 +229,19 @@ h2{margin:0;font:600 clamp(38px,5vw,60px)/1 "Barlow Condensed",sans-serif;letter
 </style>
 <section class="band ct" id="contato">
   <div class="wrap">
-    <h2>Vamos fotografar o seu próximo evento</h2>
+    <h2 id="ctt">Vamos fotografar o seu próximo evento</h2>
     <div class="row">
-      <a class="btn acc wa" href="#" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i>Pedir orçamento no WhatsApp</a>
-      <a class="btn gh" href="https://www.instagram.com/caiquesbonfim/" target="_blank" rel="noopener"><i class="ti ti-brand-instagram" aria-hidden="true"></i>Instagram</a>
+      <a class="btn acc wa" href="#" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i><span id="ctb">Pedir orçamento no WhatsApp</span></a>
+      <a class="btn gh ig" href="https://www.instagram.com/caiquesbonfim/" target="_blank" rel="noopener"><i class="ti ti-brand-instagram" aria-hidden="true"></i>Instagram</a>
     </div>
     <div class="cinfo">
-      <a class="wa" href="#" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i><span>(11) 95354-5599</span></a>
-      <a href="mailto:caiquesilvabonfim@gmail.com"><i class="ti ti-mail" aria-hidden="true"></i><span>caiquesilvabonfim@gmail.com</span></a>
-      <a href="https://www.instagram.com/caiquesbonfim/" target="_blank" rel="noopener"><i class="ti ti-brand-instagram" aria-hidden="true"></i><span>@caiquesbonfim</span></a>
+      <a class="wa" href="#" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i><span id="wat">(11) 95354-5599</span></a>
+      <a id="eml" href="mailto:caiquesilvabonfim@gmail.com"><i class="ti ti-mail" aria-hidden="true"></i><span>caiquesilvabonfim@gmail.com</span></a>
+      <a class="ig" href="https://www.instagram.com/caiquesbonfim/" target="_blank" rel="noopener"><i class="ti ti-brand-instagram" aria-hidden="true"></i><span id="igt">@caiquesbonfim</span></a>
     </div>
   </div>
 </section>
-<footer class="ft"><span>© 2026 Caique Bonfim · Fotógrafo</span><span>Corporativo, eventos, esporte, marcas, ensaios e festas</span></footer>
+<footer class="ft"><span id="ft1">© 2026 Caique Bonfim · Fotógrafo</span><span id="ft2">Corporativo, eventos, esporte, marcas, ensaios e festas</span></footer>
 <a class="fab wa" href="#" target="_blank" rel="noopener" aria-label="Pedir orçamento no WhatsApp"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i></a>
 
 <style>
@@ -279,81 +274,86 @@ h2{margin:0;font:600 clamp(38px,5vw,60px)/1 "Barlow Condensed",sans-serif;letter
 
 <script>
 {
-const DIMS={"obesityweek":[[1066,1600],[1600,1066],[1600,1066],[1066,1600],[1066,1600],[1600,1066],[1067,1600],[1600,1066],[1066,1600],[1600,1066],[1600,1096],[1600,1067]],"b2b-summit":[[1600,1066],[1066,1600],[1600,1066],[1600,1066],[1066,1600],[1066,1600],[1066,1600],[1066,1600],[1600,1066],[1600,1066],[1600,1066],[1066,1600]],"alem-da-visao":[[1600,1066],[1600,1066],[1600,1066],[1066,1600],[1067,1600],[1600,1067],[1600,1066],[1600,1066],[1600,1066],[1066,1600],[1600,1066],[1600,1066]],"reportagem":[[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900]],"kings-league":[[974,1600],[1066,1600],[1554,1600],[1600,1330],[939,1600]],"festa-15-anos":[[958,1600],[1283,1600],[1056,1600],[1100,1600],[1600,1166],[1600,1133],[1600,1599],[1600,1066],[1600,1552],[909,1600],[1600,1066],[1140,1600]],"graduacao-adon":[[1066,1600],[1066,1600],[1066,1600],[1066,1600],[1066,1600],[1066,1600],[1066,1600],[1066,1600],[1066,1600],[1066,1600],[1066,1600],[1600,1066]],"graduacao-sub-zero":[[1066,1600],[1144,1600],[1600,1066],[1600,1066],[1600,1066],[1066,1600],[1066,1600],[1600,1311],[1066,1600]],"1-ano-vicente":[[1066,1600],[1600,1518],[924,1600],[1193,1600],[1130,1600],[1428,1600],[1066,1600],[853,1600],[1600,1090],[1066,1600],[1158,1600],[1165,1600]],"ensaio-natal-vicente":[[1445,1600],[1600,1066],[1066,1600],[1600,1063],[1600,1066],[1600,1353],[1066,1600],[1066,1600],[1066,1600],[1600,1125],[1066,1600]],"pedido-casamento":[[1600,1028],[923,1600],[1119,1600],[1029,1600],[1085,1600],[1137,1600],[1085,1600],[901,1600],[1305,1600],[1600,1219],[1217,1600],[1125,1600]],"irmaos-paraty":[[980,1600],[901,1600],[1171,1600],[1066,1600],[998,1600],[1066,1600],[1089,1600],[1066,1600],[1066,1600]],"kids-cake-conteudo":[[1066,1600],[954,1600],[1066,1600],[1066,1600],[1346,1600],[1066,1600],[1058,1600],[1313,1600],[1600,1008]],"inauguracao-kids-cake":[[1066,1600],[1066,1600],[1066,1600],[884,1600],[1094,1600],[1066,1600],[1066,1600],[1066,1600],[1066,1600],[1066,1600],[1600,1066]],"dra-gabriela":[[1066,1600],[1066,1600],[1066,1600],[1066,1600],[1066,1600]],"carro-classico":[[1600,1079],[1600,1010],[1600,1112],[1600,1066],[1600,1066],[1600,840],[1600,1027]]};
-const CATS={corporativo:"Corporativo",eventos:"Eventos",esporte:"Esporte e motor",marcas:"Marcas",ensaios:"Ensaios",social:"Social"};
-const ALB=[
- {s:"obesityweek",t:"ObesityWeek Brasil",c:"corporativo",cl:"Para Guedert Films",d:"Congresso médico em três dias: palestras, estandes e networking.",cy:[3,1,6,10]},
- {s:"b2b-summit",t:"B2B Summit",c:"corporativo",cl:"Para Guedert Films",d:"Palco, entrevistas, estandes e ativações de marca.",cy:[2,1,4,6]},
- {s:"reportagem",t:"Além da Visão · Reportagem",c:"eventos",cl:"Para Massa Pop TV",d:"Os bastidores da reportagem no autódromo, com o desafio do piloto vendado.",cy:[8,4,1,12]},
- {s:"alem-da-visao",t:"Além da Visão · Track Day",c:"esporte",cl:"Track day",d:"Monopostos, superesportivos e a rotina dos boxes num dia de pista.",cy:[4,2,9,12]},
- {s:"1-ano-vicente",t:"1 ano do Vicente",c:"social",cl:"Festa em família",d:"O aniversário de um ano, entre balões e bolo.",cy:[1,4,7,9]},
- {s:"kings-league",t:"Final da Kings League",c:"eventos",cl:"Evento",d:"A bateria e a torcida no dia da final.",cy:[1,3,2,4]},
- {s:"graduacao-adon",t:"Graduação de Muay Thai · Equipe Adon",c:"esporte",cl:"Para Equipe Adon",d:"Exame de graduação num ginásio lotado, do aquecimento à foto oficial.",cy:[6,1,11,12]},
- {s:"inauguracao-kids-cake",t:"Inauguração Kids Cake",c:"eventos",cl:"Para Kids Cake",d:"A abertura do espaço físico: produtos, convidados e detalhes.",cy:[1,2,8,11]},
- {s:"kids-cake-conteudo",t:"Kids Cake · conteúdo para redes",c:"marcas",cl:"Para Kids Cake",d:"Bolos, cozinha e bastidores para as redes sociais.",cy:[1,2,3,6]},
- {s:"dra-gabriela",t:"Dra. Gabriela Vale · posicionamento",c:"marcas",cl:"Para Dra. Gabriela Vale",d:"Retratos em atendimento para o posicionamento digital.",cy:[1,2,5,3]},
- {s:"pedido-casamento",t:"Pedido de casamento · João e Lavinia",c:"ensaios",cl:"Ensaio",d:"Do passeio no parque ao sim, com o anel em detalhe.",cy:[9,1,10,11]},
- {s:"irmaos-paraty",t:"Irmãos em Paraty",c:"ensaios",cl:"Ensaio",d:"Retratos ao ar livre, entre as pedras e o mar.",cy:[1,5,8,9]},
- {s:"ensaio-natal-vicente",t:"Ensaio de Natal · Vicente",c:"ensaios",cl:"Ensaio de família",d:"O primeiro Natal do Vicente, em casa, com os pais.",cy:[1,10,9,2]},
- {s:"festa-15-anos",t:"Festa de 15 anos",c:"social",cl:"Festa",d:"Cerimônia, família e pista de dança.",cy:[12,1,7,10]},
- {s:"graduacao-sub-zero",t:"Graduação de Muay Thai · Equipe Sub Zero",c:"esporte",cl:"Para Equipe Sub Zero",d:"Treino e graduação na academia, com detalhe das luvas.",cy:[1,5,6,9]},
- {s:"carro-classico",t:"Carro clássico",c:"esporte",cl:"Autoral",d:"Um coupé amarelo em detalhes, com tom de filme.",cy:[1,2,4,5]}
-];
-const HERO=[["alem-da-visao",1],["obesityweek",2],["1-ano-vicente",9],["b2b-summit",4],["reportagem",8],["alem-da-visao",2],["obesityweek",3],["1-ano-vicente",2],["reportagem",1]];
-const P=(s,i)=>`img/${s}/${String(i).padStart(2,"0")}.jpg`;
-const T=(s,i)=>`img/${s}/t/${String(i).padStart(2,"0")}.jpg`;
 const $=id=>document.getElementById(id);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const byS=Object.fromEntries(ALB.map(a=>[a.s,a]));
-const WA="https://wa.me/5511953545599?text="+encodeURIComponent("Olá, Caique! Vi seu portfólio e quero um orçamento para ");
+const T=p=>"t/"+p;
+const ORDER=["corporativo","eventos","esporte","marcas","ensaios","social"];
+document.addEventListener("error",e=>{const i=e.target;if(i&&i.tagName==="IMG"&&i.src.includes("/t/img/")){i.src=i.src.replace("/t/img/","/img/")}},true);
+const get=(u,fb)=>fetch(u,{cache:"no-cache"}).then(r=>r.ok?r.json():fb).catch(()=>fb);
+Promise.all([get("content/site.json",{}),get("content/albuns.json",[]),get("content/dims.json",{})]).then(([S,A,D])=>start(S,A,D));
+
+function start(S,A,D){
+const txt=(id,v)=>{if(v!=null&&v!==""&&$(id))$(id).textContent=v};
+const ALB=A.filter(a=>a&&!a.oculto&&a.id&&Array.isArray(a.fotos)&&a.fotos.length).map(a=>({...a,id:String(a.id).toLowerCase().replace(/[^a-z0-9-]/g,"-"),capa:a.capa||a.fotos[0]}));
+const byS=Object.fromEntries(ALB.map(a=>[a.id,a]));
+const CATS=Object.assign({corporativo:"Corporativo",eventos:"Eventos",esporte:"Esporte e motor",marcas:"Marcas",ensaios:"Ensaios",social:"Social"},S.categorias||{});
+const catName=c=>CATS[c]||c||"";
+
+txt("lg",S.nome);txt("hn",S.nome);txt("hs",S.subtitulo);txt("bvt",S.botao_ver_trabalhos);
+if(S.botao_orcamento)document.querySelectorAll(".bo").forEach(b=>b.textContent=S.botao_orcamento);
+txt("clt",S.clientes_titulo);
+const cl=(S.clientes||[]).filter(Boolean);
+$("cll").innerHTML=cl.map(c=>`<b>${esc(c)}</b>`).join("");
+if(!cl.length)$("cli").hidden=true;
+txt("trt",S.trabalhos_titulo);txt("sbt",S.sobre_titulo);
+if(S.sobre_texto)$("sbx").innerHTML=String(S.sobre_texto).split(/\n\s*\n/).map(p=>`<p>${esc(p.trim())}</p>`).join("");
+$("stp").innerHTML=(S.passos||[]).filter(p=>p&&(p.titulo||p.texto)).map(p=>`<li><b>${esc(p.titulo)}</b><span>${esc(p.texto)}</span></li>`).join("");
+if(S.sobre_foto)$("abimg").src=S.sobre_foto;
+txt("ctt",S.contato_titulo);txt("ctb",S.contato_botao);txt("wat",S.whatsapp_texto);
+if(S.email){$("eml").href="mailto:"+S.email;$("eml").querySelector("span").textContent=S.email}
+if(S.instagram){const ig=String(S.instagram).replace(/^@/,"");document.querySelectorAll(".ig").forEach(a=>a.href="https://www.instagram.com/"+encodeURIComponent(ig)+"/");txt("igt","@"+ig)}
+txt("ft1",S.rodape_esquerda);txt("ft2",S.rodape_direita);
+const WA="https://wa.me/"+String(S.whatsapp||"5511953545599").replace(/\D/g,"")+"?text="+encodeURIComponent(S.mensagem_whatsapp||"");
 document.querySelectorAll(".wa").forEach(a=>a.href=WA);
 
 const hd=$("hd");
 const onScroll=()=>{const al=$("album").style.display==="block";hd.classList.toggle("solid",scrollY>40||al);document.body.classList.toggle("sc",al||scrollY>innerHeight*.7)};
 addEventListener("scroll",onScroll,{passive:true});
 
-$("slides").innerHTML=HERO.map(([s,i],k)=>`<div class="sl${k?"":" on"}"><img src="${P(s,i)}" alt="${byS[s].t}" ${k?'loading="lazy"':'fetchpriority="high"'}></div>`).join("");
+const albumOf=p=>ALB.find(a=>a.capa===p||a.fotos.includes(p));
+let HERO=(S.destaques||[]).filter(Boolean);
+if(!HERO.length)HERO=ALB.slice(0,6).map(a=>a.capa);
+$("slides").innerHTML=HERO.map((p,k)=>{const a=albumOf(p);return `<div class="sl${k?"":" on"}"><img src="${esc(p)}" alt="${esc(a?a.titulo:"")}" ${k?'loading="lazy"':'fetchpriority="high"'}></div>`}).join("");
 $("bars").innerHTML=HERO.map((_,k)=>`<i class="${k?"":"on"}"></i>`).join("");
 const sls=[...$("slides").children],brs=[...$("bars").children];
 let hi=0;
-const setCap=()=>{const a=byS[HERO[hi][0]];$("capt").textContent=a.t;$("capl").href="#"+a.s};
+const setCap=()=>{const a=albumOf(HERO[hi]);$("capl").style.visibility=a?"visible":"hidden";if(a){$("capt").textContent=a.titulo;$("capl").href="#"+a.id}};
 const goHero=k=>{sls[hi].classList.remove("on");brs[hi].classList.remove("on");hi=(k+HERO.length)%HERO.length;void brs[hi].offsetWidth;sls[hi].classList.add("on");brs[hi].classList.add("on");setCap()};
 setCap();
-if(!RM)setInterval(()=>{if(!document.hidden&&$("home").style.display!=="none")goHero(hi+1)},6000);
+if(!RM&&HERO.length>1)setInterval(()=>{if(!document.hidden&&$("home").style.display!=="none")goHero(hi+1)},6000);
 
-$("chips").innerHTML=`<button class="on" data-c="">Todos</button>`+Object.entries(CATS).map(([k,v])=>`<button data-c="${k}">${v}</button>`).join("");
-$("cards").innerHTML=ALB.map(a=>`<a class="cd" href="#${a.s}" data-c="${a.c}">${a.cy.map((i,k)=>`<img ${k?`data-src="${T(a.s,i)}"`:`src="${T(a.s,i)}" class="on"`} alt="${k?"":a.t}" loading="lazy">`).join("")}<div><small>${CATS[a.c]} · ${a.cl}</small><strong>${a.t}</strong></div></a>`).join("");
+const used=ORDER.filter(c=>ALB.some(a=>a.categoria===c)).concat([...new Set(ALB.map(a=>a.categoria).filter(c=>c&&!ORDER.includes(c)))]);
+$("chips").innerHTML=`<button class="on" data-c="">Todos</button>`+used.map(c=>`<button data-c="${esc(c)}">${esc(catName(c))}</button>`).join("");
+const pick=a=>{const r=a.fotos.filter(p=>p!==a.capa),out=[a.capa];if(r.length){const n=Math.min(3,r.length);for(let i=0;i<n;i++)out.push(r[Math.floor((i+.5)*r.length/n)])}return out};
+$("cards").innerHTML=ALB.map(a=>`<a class="cd" href="#${esc(a.id)}" data-c="${esc(a.categoria)}">${pick(a).map((p,k)=>`<img ${k?`data-src="${esc(T(p))}"`:`src="${esc(T(p))}" class="on"`} alt="${k?"":esc(a.titulo)}" loading="lazy">`).join("")}<div><small>${esc([catName(a.categoria),a.cliente].filter(Boolean).join(" · "))}</small><strong>${esc(a.titulo)}</strong></div></a>`).join("");
 const setFilter=c=>{[...$("chips").children].forEach(b=>b.classList.toggle("on",b.dataset.c===c));[...$("cards").children].forEach(el=>el.hidden=!!c&&el.dataset.c!==c)};
 $("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setFilter(b.dataset.c)});
 
 const cards=[...$("cards").children].map((el,k)=>({el,imgs:[...el.querySelectorAll("img")],i:0,vis:false,next:performance.now()+2500+k*700}));
 const io=new IntersectionObserver(es=>es.forEach(e=>{const c=cards.find(c=>c.el===e.target);c.vis=e.isIntersecting;if(c.vis)c.imgs.forEach(im=>{if(im.dataset.src){im.src=im.dataset.src;im.removeAttribute("data-src")}})}),{rootMargin:"200px"});
 cards.forEach(c=>io.observe(c.el));
-if(!RM)setInterval(()=>{const t=performance.now();for(const c of cards){if(!c.vis||c.el.hidden||t<c.next)continue;c.imgs[c.i].classList.remove("on");c.i=(c.i+1)%c.imgs.length;c.imgs[c.i].classList.add("on");c.next=t+3600}},400);
-
-$("abimg").src=P("obesityweek",5);
+if(!RM)setInterval(()=>{const t=performance.now();for(const c of cards){if(c.imgs.length<2||!c.vis||c.el.hidden||t<c.next)continue;c.imgs[c.i].classList.remove("on");c.i=(c.i+1)%c.imgs.length;c.imgs[c.i].classList.add("on");c.next=t+3600}},400);
 
 let cur=null,li=0;
+const lb=$("lb"),lbi=$("lbi");
 const showAlbum=a=>{
   cur=a;$("home").style.display="none";$("album").style.display="block";onScroll();
-  $("at").textContent=a.t;$("am").textContent=CATS[a.c]+" · "+a.cl;$("ad").textContent=a.d;
-  const dm=DIMS[a.s];
-  $("ms").innerHTML=dm.map(([w,h],k)=>`<button data-i="${k}" aria-label="Abrir foto ${k+1} de ${dm.length}"><img src="${T(a.s,k+1)}" width="${w}" height="${h}" alt="${a.t}, foto ${k+1}" loading="${k<6?"eager":"lazy"}"></button>`).join("");
-  $("ms").querySelectorAll("img").forEach(im=>{if(im.complete)im.classList.add("ld");else im.onload=()=>im.classList.add("ld")});
-  const n=ALB[(ALB.indexOf(a)+1)%ALB.length];$("nx").href="#"+n.s;$("nx").querySelector("b").textContent=n.t+" →";
-  document.title=a.t+" · Caique Bonfim";scrollTo({top:0,behavior:"instant"});
+  $("at").textContent=a.titulo;$("am").textContent=[catName(a.categoria),a.cliente].filter(Boolean).join(" · ");$("ad").textContent=a.descricao||"";
+  $("ms").innerHTML=a.fotos.map((p,k)=>{const d=D[p];return `<button data-i="${k}" aria-label="Abrir foto ${k+1} de ${a.fotos.length}"><img src="${esc(T(p))}" ${d?`width="${d[0]}" height="${d[1]}"`:""} alt="${esc(a.titulo)}, foto ${k+1}" loading="${k<6?"eager":"lazy"}"></button>`}).join("");
+  $("ms").querySelectorAll("img").forEach(im=>{if(im.complete)im.classList.add("ld");else{im.onload=()=>im.classList.add("ld");im.addEventListener("error",()=>setTimeout(()=>im.classList.add("ld"),300))}});
+  const n=ALB[(ALB.indexOf(a)+1)%ALB.length];$("nx").href="#"+n.id;$("nx").querySelector("b").textContent=n.titulo+" →";
+  document.title=a.titulo+" · "+(S.nome||"Caique Bonfim");scrollTo({top:0,behavior:"instant"});
 };
-const showHome=()=>{cur=null;closeLb();$("album").style.display="none";$("home").style.display="block";document.title="Caique Bonfim · Fotógrafo";onScroll()};
+const closeLb=()=>{if(!lb.classList.contains("on"))return;lb.classList.remove("on");document.body.style.overflow="";const b=$("ms").querySelector(`[data-i="${li}"]`);if(b)b.focus()};
+const showHome=()=>{cur=null;closeLb();$("album").style.display="none";$("home").style.display="block";document.title=(S.nome||"Caique Bonfim")+" · "+(S.subtitulo||"Fotógrafo");onScroll()};
 $("ms").addEventListener("click",e=>{const b=e.target.closest("button");if(b)openLb(+b.dataset.i)});
-
-const lb=$("lb"),lbi=$("lbi");
-const openLb=i=>{lb.classList.add("on");document.body.style.overflow="hidden";$("lbn").textContent=cur.t;$("strip").innerHTML=DIMS[cur.s].map((_,k)=>`<button data-i="${k}" aria-label="Ir para a foto ${k+1}"><img src="${T(cur.s,k+1)}" alt="" loading="lazy"></button>`).join("");showLb(i);$("lx").focus()};
-const closeLb=()=>{if(!lb.classList.contains("on"))return;lb.classList.remove("on");document.body.style.overflow="";const b=$("ms").querySelector(`[data-i="${li}"]`);if(b)b.focus({preventScroll:false})};
-const showLb=i=>{const n=DIMS[cur.s].length;li=(i+n)%n;lbi.style.opacity=0;const src=P(cur.s,li+1);const pre=new Image();pre.onload=pre.onerror=()=>{lbi.src=src;lbi.alt=cur.t+", foto "+(li+1);lbi.style.opacity=1};pre.src=src;
+const openLb=i=>{lb.classList.add("on");document.body.style.overflow="hidden";$("lbn").textContent=cur.titulo;$("strip").innerHTML=cur.fotos.map((p,k)=>`<button data-i="${k}" aria-label="Ir para a foto ${k+1}"><img src="${esc(T(p))}" alt="" loading="lazy"></button>`).join("");showLb(i);$("lx").focus()};
+const showLb=i=>{const n=cur.fotos.length;li=(i+n)%n;lbi.style.opacity=0;const src=cur.fotos[li];const pre=new Image();pre.onload=pre.onerror=()=>{lbi.src=src;lbi.alt=cur.titulo+", foto "+(li+1);lbi.style.opacity=1};pre.src=src;
   $("lbc").textContent=(li+1)+" de "+n;
   [...$("strip").children].forEach((b,k)=>b.classList.toggle("on",k===li));
   const ab=$("strip").children[li];if(ab)ab.scrollIntoView({block:"nearest",inline:"center",behavior:RM?"auto":"smooth"});
-  [li+1,li-1].forEach(k=>{const m=new Image();m.src=P(cur.s,((k+n)%n)+1)})};
+  [li+1,li-1].forEach(k=>{const m=new Image();m.src=cur.fotos[(k+n)%n]})};
 $("lp").onclick=()=>showLb(li-1);$("ln").onclick=()=>showLb(li+1);$("lx").onclick=closeLb;
 $("strip").addEventListener("click",e=>{const b=e.target.closest("button");if(b)showLb(+b.dataset.i)});
 addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="ArrowRight")showLb(li+1);else if(e.key==="ArrowLeft")showLb(li-1);else if(e.key==="Escape")closeLb()});
@@ -363,16 +363,18 @@ $("lbm").addEventListener("touchend",e=>{if(tx===null)return;const dx=e.changedT
 $("lbm").addEventListener("click",e=>{if(e.target===$("lbm"))closeLb()});
 
 const route=()=>{
-  const h=location.hash.slice(1);
+  const h=decodeURIComponent(location.hash.slice(1));
   if(byS[h]){showAlbum(byS[h]);return}
   const wasAlbum=$("album").style.display==="block";
   showHome();
-  if(CATS[h]){setFilter(h);$("trabalhos").scrollIntoView()}
-  else if(["trabalhos","sobre","contato"].includes(h)){if(wasAlbum)requestAnimationFrame(()=>$(h).scrollIntoView());}
-  else if(h==="inicio"||!h){if(wasAlbum)scrollTo({top:0,behavior:"instant"})}
+  if(used.includes(h)){setFilter(h);$("trabalhos").scrollIntoView()}
+  else if(["trabalhos","sobre","contato"].includes(h)){if(wasAlbum)requestAnimationFrame(()=>$(h).scrollIntoView())}
+  else if(wasAlbum)scrollTo({top:0,behavior:"instant"});
 };
 addEventListener("hashchange",route);route();
 }
+}
+
 </script>
 </body>
 </html>

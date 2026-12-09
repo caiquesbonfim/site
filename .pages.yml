@@ -1,0 +1,151 @@
+media:
+  input: img
+  output: img
+
+content:
+  - name: albuns
+    label: Trabalhos (álbuns)
+    icon: photo
+    type: file
+    path: content/albuns.json
+    list: true
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: id
+        label: Endereço do álbum
+        type: string
+        required: true
+        description: "Só letras minúsculas, números e hífens, sem espaços nem acentos. Ex.: obesityweek. Aparece no link: .../site/#obesityweek"
+      - name: categoria
+        label: Categoria
+        type: select
+        required: true
+        options:
+          values:
+            - { value: corporativo, label: Corporativo }
+            - { value: eventos, label: Eventos }
+            - { value: esporte, label: Esporte e motor }
+            - { value: marcas, label: Marcas }
+            - { value: ensaios, label: Ensaios }
+            - { value: social, label: Social }
+      - name: cliente
+        label: Cliente ou legenda curta
+        type: string
+        description: "Ex.: Para Guedert Films. Aparece no cartão e no topo do álbum."
+      - name: descricao
+        label: Descrição
+        type: text
+      - name: capa
+        label: Capa
+        type: image
+        description: "A foto que aparece primeiro no cartão do trabalho."
+        options:
+          extensions: [jpg, jpeg, png, webp]
+      - name: fotos
+        label: Fotos do álbum
+        type: image
+        description: "Arraste para mudar a ordem. Exporte as fotos com até 2048 px no lado maior."
+        options:
+          multiple: true
+          unique: true
+          extensions: [jpg, jpeg, png, webp]
+      - name: oculto
+        label: Esconder este trabalho do site
+        type: boolean
+        default: false
+
+  - name: site
+    label: Textos do site
+    icon: settings
+    type: file
+    path: content/site.json
+    fields:
+      - name: nome
+        label: Nome
+        type: string
+      - name: subtitulo
+        label: Frase embaixo do nome
+        type: string
+      - name: botao_orcamento
+        label: Texto do botão de orçamento
+        type: string
+      - name: botao_ver_trabalhos
+        label: Texto do botão "Ver trabalhos"
+        type: string
+      - name: destaques
+        label: Fotos que passam no topo
+        type: image
+        description: "Prefira fotos horizontais. O nome do trabalho aparece sozinho, conforme o álbum da foto."
+        options:
+          multiple: true
+          unique: true
+          extensions: [jpg, jpeg, png, webp]
+      - name: clientes_titulo
+        label: Título da faixa de clientes
+        type: string
+      - name: clientes
+        label: Clientes
+        type: string
+        list: true
+      - name: trabalhos_titulo
+        label: Título da seção de trabalhos
+        type: string
+      - name: categorias
+        label: Nomes das categorias
+        type: object
+        fields:
+          - { name: corporativo, label: Corporativo, type: string }
+          - { name: eventos, label: Eventos, type: string }
+          - { name: esporte, label: Esporte e motor, type: string }
+          - { name: marcas, label: Marcas, type: string }
+          - { name: ensaios, label: Ensaios, type: string }
+          - { name: social, label: Social, type: string }
+      - name: sobre_titulo
+        label: Título do Sobre
+        type: string
+      - name: sobre_foto
+        label: Foto do Sobre
+        type: image
+        options:
+          extensions: [jpg, jpeg, png, webp]
+      - name: sobre_texto
+        label: Texto do Sobre
+        type: text
+        description: "Deixe uma linha em branco entre os parágrafos."
+      - name: passos
+        label: Passos (Como funciona)
+        type: object
+        list: true
+        fields:
+          - { name: titulo, label: Título, type: string }
+          - { name: texto, label: Texto, type: string }
+      - name: contato_titulo
+        label: Título do contato
+        type: string
+      - name: contato_botao
+        label: Texto do botão do WhatsApp no contato
+        type: string
+      - name: whatsapp
+        label: WhatsApp (só números, com 55 e DDD)
+        type: string
+      - name: whatsapp_texto
+        label: WhatsApp como aparece no site
+        type: string
+      - name: mensagem_whatsapp
+        label: Mensagem que já vem escrita no WhatsApp
+        type: text
+      - name: email
+        label: E-mail
+        type: string
+      - name: instagram
+        label: Instagram (sem @)
+        type: string
+      - name: rodape_esquerda
+        label: Rodapé, à esquerda
+        type: string
+      - name: rodape_direita
+        label: Rodapé, à direita
+        type: string
