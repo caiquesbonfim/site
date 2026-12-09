@@ -71,11 +71,14 @@ img{max-width:100%;display:block}
 
 <style>
 .hero{position:relative;height:100svh;min-height:560px;max-height:1000px;overflow:hidden;background:#000}
-.sl{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
-.sl.on{opacity:1}
-.sl img{width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
-.sl.on img{animation:kb 9s linear forwards}
-@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.10)}}
+.sl{position:absolute;inset:0;opacity:0;z-index:0;transition:opacity 2.2s cubic-bezier(.4,0,.2,1)}
+.sl.on{opacity:1;z-index:2}
+.sl.out{opacity:1;z-index:1;transition:none}
+.sl img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);will-change:transform}
+.sl.zi.on img,.sl.zi.out img{animation:zin 9s cubic-bezier(.45,0,.55,1) forwards}
+.sl.zo.on img,.sl.zo.out img{animation:zout 9s cubic-bezier(.45,0,.55,1) forwards}
+@keyframes zin{from{transform:scale(1)}to{transform:scale(1.12)}}
+@keyframes zout{from{transform:scale(1.12)}to{transform:scale(1)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,15,.55) 0,rgba(14,14,15,0) 22%,rgba(14,14,15,0) 45%,rgba(14,14,15,.88) 100%);pointer-events:none}
 .ht{position:absolute;z-index:2;left:var(--g);right:var(--g);bottom:clamp(28px,6vh,64px);display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .ht h1{margin:0;font:600 clamp(60px,10vw,138px)/.9 "Barlow Condensed",sans-serif;letter-spacing:-.01em}
@@ -314,12 +317,12 @@ addEventListener("scroll",onScroll,{passive:true});
 const albumOf=p=>ALB.find(a=>a.capa===p||a.fotos.includes(p));
 let HERO=(S.destaques||[]).filter(Boolean);
 if(!HERO.length)HERO=ALB.slice(0,6).map(a=>a.capa);
-$("slides").innerHTML=HERO.map((p,k)=>{const a=albumOf(p);return `<div class="sl${k?"":" on"}"><img src="${esc(p)}" alt="${esc(a?a.titulo:"")}" ${k?'loading="lazy"':'fetchpriority="high"'}></div>`}).join("");
+$("slides").innerHTML=HERO.map((p,k)=>{const a=albumOf(p);return `<div class="sl ${k%2?"zo":"zi"}${k?"":" on"}"><img src="${esc(p)}" alt="${esc(a?a.titulo:"")}" ${k?'loading="lazy"':'fetchpriority="high"'}></div>`}).join("");
 $("bars").innerHTML=HERO.map((_,k)=>`<i class="${k?"":"on"}"></i>`).join("");
 const sls=[...$("slides").children],brs=[...$("bars").children];
 let hi=0;
 const setCap=()=>{const a=albumOf(HERO[hi]);$("capl").style.visibility=a?"visible":"hidden";if(a){$("capt").textContent=a.titulo;$("capl").href="#"+a.id}};
-const goHero=k=>{sls[hi].classList.remove("on");brs[hi].classList.remove("on");hi=(k+HERO.length)%HERO.length;void brs[hi].offsetWidth;sls[hi].classList.add("on");brs[hi].classList.add("on");setCap()};
+const goHero=k=>{const p=sls[hi];p.classList.remove("on");p.classList.add("out");setTimeout(()=>p.classList.remove("out"),2400);brs[hi].classList.remove("on");hi=(k+HERO.length)%HERO.length;const n=sls[hi];n.classList.remove("out");void n.offsetWidth;n.classList.add("on");void brs[hi].offsetWidth;brs[hi].classList.add("on");setCap()};
 setCap();
 if(!RM&&HERO.length>1)setInterval(()=>{if(!document.hidden&&$("home").style.display!=="none")goHero(hi+1)},6000);
 
